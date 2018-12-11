@@ -1,4 +1,3 @@
-# ZoKrates DevCall Structure
 The ZoKrates DevCall is intended as a brief (30 min) update meeting and structured as follows:
 
 ### Dev Update Round
