@@ -15,5 +15,5 @@
 * Type: Bug             #ee0701
 * Type: Documentation   #5319e7
 * Type: Enhancement     #1d76db
-* Type: Maintenance     #fbca04
+* Type: Build/CI     #fbca04
 * Type: Question        #cc317c
