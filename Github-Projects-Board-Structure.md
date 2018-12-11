@@ -1,3 +1,5 @@
+This page outlines the configuration of the ZoKrates core github project board.
+
 ## Columns
 * Product Backlog
 * Release Backlog
