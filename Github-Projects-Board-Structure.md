@@ -19,3 +19,6 @@
 * Type: Enhancement     #1d76db
 * Type: Build/CI        #fbca04
 * Type: Question        #cc317c
+
+## Automation Rules
+[Automation rules](https://help.github.com/articles/about-automation-for-project-boards/) are currently not implemented.
